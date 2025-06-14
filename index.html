@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars Messenger</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Mars Messenger</h1>
+            <div class="status-indicator">
+                <span class="status-text">Mars Status:</span>
+                <span class="status-value">Online</span>
+                <div class="planet-icon mars"></div>
+            </div>
+        </header>
+        
+        <main>
+            <div class="chat-container">
+                <div class="chat-header">
+                    <h2>Conversation with AI Assistant</h2>
+                </div>
+                <div class="chat-messages" id="chatMessages"></div>
+                <div class="chat-input">
+                    <textarea id="userInput" placeholder="Type your message here..."></textarea>
+                    <button id="sendBtn">Send</button>
+                </div>
+            </div>
+            
+            <div class="transmission-container hidden" id="transmissionContainer">
+                <div class="transmission-header">
+                    <h2>Transmitting to Mars</h2>
+                    <div class="transmission-time" id="transmissionTime">Calculating transmission time...</div>
+                </div>
+                <div class="transmission-progress">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <div class="transmission-content">
+                    <h3>Message Payload:</h3>
+                    <pre id="messagePayload"></pre>
+                </div>
+                <button id="cancelBtn" class="cancel-btn">Cancel Transmission</button>
+            </div>
+        </main>
+    </div>
+    
+    <script type="importmap">
+        {
+            "imports": {
+                "websim/database": "https://esm.sh/websim-database"
+            }
+        }
+    </script>
+    <script src="app.js" type="module"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
